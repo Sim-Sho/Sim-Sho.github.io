@@ -3,19 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Noise Vibe Spectrum — ShimSho</title>
-  <meta name="description" content="Transform your smartphone into a powerful noise and vibration analysis tool with Noise Vibe Spectrum by ShimSho. Measure sound levels in dB and vibration frequency spectra on iOS." />
+  <title>Noise Vibe Spectrum | VC Curve &amp; Vibration Analyzer for iPhone</title>
+  <meta name="description" content="Measure noise and vibration on iPhone, create VC (Vibration Criteria) curves, and explore FFT, 1/3-octave views, A/C weighting, and optional CSV export." />
+  <meta name="google-site-verification" content="t3ZnGzvL0X9_WqXgMyGVdxlN3TEpaQOEZ_7VjFzFMsQ" />
+  <link rel="canonical" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <link rel="alternate" hreflang="en" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <link rel="alternate" hreflang="ja" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/ja/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/zh/" />
+  <link rel="alternate" hreflang="ko" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/ko/" />
+  <link rel="alternate" hreflang="fr" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/fr/" />
+  <link rel="alternate" hreflang="x-default" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ShimSho" />
+  <meta property="og:title" content="Noise Vibe Spectrum | VC Curve &amp; Vibration Analyzer for iPhone" />
+  <meta property="og:description" content="Measure noise and vibration, create VC (Vibration Criteria) curves, and review frequency spectra on iPhone." />
+  <meta property="og:url" content="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../../assets/css/style.css" />
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
+    "@type": "SoftwareApplication",
     "name": "Noise Vibe Spectrum",
-    "description": "Transform your smartphone into a powerful noise and vibration analysis tool. Measure sound pressure levels in dB and analyse vibration frequency spectra in real time.",
-    "operatingSystem": "iOS",
-    "applicationCategory": "UtilitiesApplication",
+    "description": "Measure ambient sound levels in dB, analyze vibration spectra, and create VC (Vibration Criteria) curves with an iPhone or iPad. View FFT and one-third-octave bands, use A/C weighting controls, and optionally export CSV data with Premium.",
+    "operatingSystem": "iOS 13.0 or later",
+    "applicationCategory": "Business",
+    "isAccessibleForFree": true,
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -30,12 +46,15 @@
       "url": "https://sim-sho.github.io/"
     },
     "featureList": [
-      "Real-time noise level measurement (dB)",
-      "Vibration spectrum analysis using accelerometer",
-      "Frequency spectrum visualisation",
-      "On-device processing — no data sent to servers"
+      "Ambient sound level measurement in dB with A/C weighting controls",
+      "Vibration analysis using the built-in accelerometer",
+      "FFT and one-third-octave frequency spectrum views",
+      "Create VC (Vibration Criteria) curves for vibration evaluation",
+      "Optional CSV export and filters with the Premium upgrade"
     ],
-    "keywords": "noise measurement, vibration analysis, sound level meter, accelerometer, spectrum analyser, dB meter, smartphone vibration test, iOS"
+    "keywords": "noise meter, sound level meter, vibration measurement, vibration spectrum, VC curve, vibration criteria curve, FFT, one-third-octave bands, dB meter, iPhone, iPad",
+    "inLanguage": "en",
+    "sameAs": "https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
   }
   </script>
 </head>
@@ -54,6 +73,14 @@
 
   <!-- Breadcrumb -->
   <div class="container">
+    <nav class="language-switch" aria-label="Language">
+      <span>Language:</span>
+      <a href="./" lang="en" aria-current="page">English</a>
+      <a href="./ja/" lang="ja">日本語</a>
+      <a href="./zh/" lang="zh-Hans">简体中文</a>
+      <a href="./ko/" lang="ko">한국어</a>
+      <a href="./fr/" lang="fr">Français</a>
+    </nav>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="../../">Home</a>
       <span class="breadcrumb__sep">›</span>
@@ -70,9 +97,8 @@
       <div class="hero__badge">iOS App</div>
       <h1 class="hero__title">Noise Vibe <span class="highlight">Spectrum</span></h1>
       <p class="hero__subtitle">
-        Transform your smartphone into a powerful noise and vibration analysis tool.
-        Perfect for professionals, DIY enthusiasts, and anyone who wants to quantitatively
-        measure the "sounds" and "shakes" of everyday life.
+        Measure ambient sound levels in dB and explore vibration frequency spectra using your iPhone's built-in microphone and accelerometer.
+        View FFT and one-third-octave bands, and create VC (Vibration Criteria) curves to evaluate vibration measurements.
       </p>
       <div class="btn-group">
         <a href="https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
@@ -92,10 +118,9 @@
     <div class="container">
       <h2 class="section__title">About the App</h2>
       <p style="color: var(--color-text-muted); font-size: 1rem; max-width: 680px;">
-        Noise Vibe Spectrum turns your iPhone into a precision measurement device.
-        Whether you're checking the noise level of your workspace, analyzing machine vibrations,
-        or simply satisfying your curiosity, the app gives you clear, real-time data in an
-        intuitive interface.
+        Noise Vibe Spectrum is a noise meter and vibration analysis app for iPhone and iPad.
+        Check sound levels with A/C weighting controls, inspect vibration data, and compare frequency content
+        with FFT and one-third-octave views. Create VC (Vibration Criteria) curves to evaluate vibration data. Readings depend on the device and measurement conditions and are not a substitute for calibrated professional equipment.
       </p>
     </div>
   </section>
@@ -111,7 +136,13 @@
         <div class="feature-card">
           <div class="feature-card__icon">📊</div>
           <div class="feature-card__title">Real-time Spectrum Analysis</div>
-          <p class="feature-card__desc">Visualize audio and vibration data as live frequency spectra.</p>
+          <p class="feature-card__desc">Explore FFT and one-third-octave views of audio and vibration frequency data.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">📈</div>
+          <div class="feature-card__title">Create VC Curves</div>
+          <p class="feature-card__desc">Create VC (Vibration Criteria) curves and use them to evaluate vibration measurements.</p>
         </div>
 
         <div class="feature-card">
@@ -123,7 +154,7 @@
         <div class="feature-card">
           <div class="feature-card__icon">🔉</div>
           <div class="feature-card__title">Noise Level Monitoring</div>
-          <p class="feature-card__desc">Measure ambient sound pressure levels in dB with precision.</p>
+          <p class="feature-card__desc">Check ambient sound levels in dB and use the available A/C weighting controls.</p>
         </div>
 
         <div class="feature-card">
@@ -132,71 +163,28 @@
           <p class="feature-card__desc">Designed for both professionals and everyday users — no expertise required.</p>
         </div>
 
+        <div class="feature-card">
+          <div class="feature-card__icon">📄</div>
+          <div class="feature-card__title">Optional CSV Export</div>
+          <p class="feature-card__desc">CSV export and additional filters are available with the optional Premium upgrade.</p>
+        </div>
+
       </div>
     </div>
   </section>
 
   <hr class="divider" />
 
-  <!-- Japanese Section -->
-  <section class="section" id="ja" lang="ja">
+  <section class="section" id="vc-curves">
     <div class="container">
-      <h2 class="section__title">アプリ紹介（日本語）</h2>
-      <p style="color: var(--color-text-muted); font-size: 1rem; max-width: 680px; margin-bottom: 24px;">
-        <strong style="color: var(--color-text)">Noise Vibe Spectrum</strong>は、iPhoneをノイズ・振動の計測ツールに変えるiOSアプリです。
-        内蔵マイクと加速度センサーを活用し、騒音レベル（dB）や振動の周波数スペクトルをリアルタイムで可視化します。
+      <h2 class="section__title">VC Curves for Vibration Evaluation</h2>
+      <p style="color:var(--color-text-muted);max-width:680px;">
+        VC (Vibration Criteria) curves show vibration reference levels by frequency. They are commonly used when evaluating vibration-sensitive environments, such as rooms for precision equipment or laboratories. Noise Vibe Spectrum lets you create VC curves and use them as a reference when reviewing vibration measurements. Curves are an evaluation aid, not a certification; use calibrated professional equipment when a formal measurement is required.
       </p>
-
-      <div class="feature-grid">
-
-        <div class="feature-card">
-          <div class="feature-card__icon">📳</div>
-          <div class="feature-card__title">スマホで振動測定</div>
-          <p class="feature-card__desc">
-            加速度センサーを使って振動強度・周波数スペクトルを計測。機械のびびり音や交通振動の確認に。
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">🔉</div>
-          <div class="feature-card__title">騒音レベルの計測</div>
-          <p class="feature-card__desc">
-            マイクを使って周囲の騒音をdBで計測。職場環境の確認や防音対策の効果測定などに活用できます。
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">📊</div>
-          <div class="feature-card__title">リアルタイム周波数解析</div>
-          <p class="feature-card__desc">
-            音・振動データをリアルタイムで周波数スペクトルとして表示。どの周波数帯が強いか一目で確認できます。
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">🔒</div>
-          <div class="feature-card__title">完全オフライン動作</div>
-          <p class="feature-card__desc">
-            センサーデータはすべてデバイス内で処理。外部サーバーへの送信は一切行いません。
-          </p>
-        </div>
-
-      </div>
-
-      <div style="margin-top: 32px;">
-        <p style="color: var(--color-text-muted); font-size: 0.95rem; max-width: 680px;">
-          <strong style="color: var(--color-text)">こんな方におすすめ：</strong><br />
-          スマートフォンで手軽に振動測定・騒音測定を行いたい方 / 機械の異常振動を確認したい方 /
-          住環境の騒音・振動が気になる方 / DIYや設備点検での計測ツールを探している方
-        </p>
-      </div>
-
-      <div style="margin-top: 28px;">
-        <a href="https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
-           class="btn btn--primary" target="_blank" rel="noopener">
-          &#xf8ff; App Store でダウンロード（無料）
-        </a>
-      </div>
+      <h3 style="margin-top:24px;">Start a measurement</h3>
+      <p style="color:var(--color-text-muted);max-width:680px;">
+        The app interface is currently in English. Select the <strong>Vibration</strong> tab and tap <strong>Start</strong> to measure vibration, or choose <strong>Noise</strong> and tap <strong>Start</strong> to measure sound.
+      </p>
     </div>
   </section>
 

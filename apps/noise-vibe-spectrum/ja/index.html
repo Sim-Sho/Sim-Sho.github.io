@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noise Vibe Spectrum｜VC曲線作成・騒音計・振動解析アプリ</title>
+  <meta name="description" content="iPhoneで騒音・振動を測定し、VC（Vibration Criteria）曲線を作成して振動を評価。FFT、1/3オクターブ、A/C特性にも対応。" />
+  <link rel="canonical" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/ja/" />
+  <link rel="alternate" hreflang="en" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <link rel="alternate" hreflang="ja" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/ja/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/zh/" />
+  <link rel="alternate" hreflang="ko" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/ko/" />
+  <link rel="alternate" hreflang="fr" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/fr/" />
+  <link rel="alternate" hreflang="x-default" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ShimSho" />
+  <meta property="og:title" content="Noise Vibe Spectrum｜VC曲線作成・騒音計・振動解析アプリ" />
+  <meta property="og:description" content="iPhoneで騒音・振動を測定し、VC曲線を作成して評価。FFT、1/3オクターブ、A/C特性に対応。" />
+  <meta property="og:url" content="https://sim-sho.github.io/apps/noise-vibe-spectrum/ja/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="stylesheet" href="../../../assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Noise Vibe Spectrum",
+    "description": "iPhoneやiPadで騒音と振動を測定し、VC（Vibration Criteria）曲線を作成して振動を評価できるiOSアプリ。FFT、1/3オクターブ表示、A/C特性にも対応。",
+    "operatingSystem": "iOS 13.0 or later",
+    "applicationCategory": "Business",
+    "inLanguage": "ja",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://sim-sho.github.io/apps/noise-vibe-spectrum/ja/",
+    "downloadUrl": "https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499",
+    "featureList": ["騒音レベルのdB表示とA/C特性", "加速度センサーによる振動解析", "FFT・1/3オクターブ表示", "VC曲線の作成と振動評価", "PremiumでCSV出力と追加フィルター"],
+    "sameAs": "https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
+  }
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../../../" class="nav__logo">Shim<span>Sho</span></a>
+      <ul class="nav__links">
+        <li><a href="../../../#apps">アプリ</a></li>
+        <li><a href="../../../#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <nav class="language-switch" aria-label="言語">
+      <span>言語:</span>
+      <a href="../" lang="en">English</a>
+      <a href="./" lang="ja" aria-current="page">日本語</a>
+      <a href="../zh/" lang="zh-Hans">简体中文</a>
+      <a href="../ko/" lang="ko">한국어</a>
+      <a href="../fr/" lang="fr">Français</a>
+    </nav>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="../../../">ホーム</a><span class="breadcrumb__sep">›</span>
+      <a href="../">Noise Vibe Spectrum</a><span class="breadcrumb__sep">›</span>
+      <span>日本語</span>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__icon" aria-hidden="true">🔊</div>
+        <div class="hero__badge">iPhone・iPad用 騒音計／振動解析</div>
+        <h1 class="hero__title">Noise Vibe <span class="highlight">Spectrum</span></h1>
+        <p class="hero__subtitle">iPhoneのマイクと加速度センサーで騒音や機器の振動を測定。周波数スペクトルの確認に加え、VC（Vibration Criteria）曲線を作成して振動を評価できます。</p>
+        <div class="btn-group">
+          <a href="https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499" class="btn btn--primary" target="_blank" rel="noopener">App Storeで見る</a>
+          <a href="#features" class="btn btn--outline">機能を見る</a>
+          <a href="../privacy-policy.html" class="btn btn--outline">プライバシーポリシー（英語）</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="section" id="vc-curves">
+      <div class="container">
+        <h2 class="section__title">VC曲線とは？振動基準を使った評価</h2>
+        <p style="color:var(--color-text-muted);max-width:680px;">VC（Vibration Criteria）曲線は、周波数ごとの振動基準を示す曲線です。研究室や精密機器を設置する場所など、振動に敏感な環境を評価する際の参考に使われます。Noise Vibe SpectrumではVC曲線を作成し、振動測定結果の評価に活用できます。曲線は評価の参考であり、正式な認証や校正済み専門計測器の代わりにはなりません。</p>
+        <h3 style="margin-top:24px;">測定を始める</h3>
+        <p style="color:var(--color-text-muted);max-width:680px;">アプリ内の表示言語は英語です。振動を測るときは<strong>Vibration</strong>タブ、騒音を測るときは<strong>Noise</strong>タブを開き、それぞれ<strong>Start</strong>をタップします。</p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">騒音と振動を周波数で確認</h2>
+        <p style="color:var(--color-text-muted);max-width:680px;">Noise Vibe Spectrumは、iPhoneやiPadを使って環境音のレベルや機械の振動を確認するiOSアプリです。騒音の目安をdBで見たり、FFTや1/3オクターブの周波数表示で音・振動の傾向を調べたりできます。VC（Vibration Criteria）曲線を作成して振動データを評価することもできます。測定値は端末や測定環境に左右されるため、校正済みの専門計測器の代替ではありません。</p>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section__title">主な機能</h2>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-card__icon" aria-hidden="true">🔉</div><h3 class="feature-card__title">騒音レベルをdBで確認</h3><p class="feature-card__desc">内蔵マイクで周囲の音を測定。A特性・C特性の設定を使って騒音を確認できます。</p></article>
+          <article class="feature-card"><div class="feature-card__icon" aria-hidden="true">📳</div><h3 class="feature-card__title">振動スペクトル解析</h3><p class="feature-card__desc">内蔵加速度センサーを使い、スマートフォンに伝わる振動を確認します。</p></article>
+          <article class="feature-card"><div class="feature-card__icon" aria-hidden="true">📊</div><h3 class="feature-card__title">FFT・1/3オクターブ表示</h3><p class="feature-card__desc">周波数成分をスペクトルや1/3オクターブ帯域で表示し、音や振動の特徴を把握できます。</p></article>
+          <article class="feature-card"><div class="feature-card__icon" aria-hidden="true">📈</div><h3 class="feature-card__title">VC曲線の作成・振動評価</h3><p class="feature-card__desc">VC（Vibration Criteria）曲線を作成し、測定した振動データの評価に活用できます。</p></article>
+          <article class="feature-card"><div class="feature-card__icon" aria-hidden="true">📄</div><h3 class="feature-card__title">CSV出力などのPremium機能</h3><p class="feature-card__desc">CSV書き出しや追加フィルターは、アプリ内のPremiumアップグレードで利用できます。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">対応環境とアプリ内言語</h2>
+        <div class="info-box"><div class="info-box__label">対応OS</div><div class="info-box__value">iOS 13.0以降（iPhone・iPad）</div></div>
+        <div class="info-box"><div class="info-box__label">価格</div><div class="info-box__value">無料ダウンロード・アプリ内課金あり</div></div>
+        <p style="color:var(--color-text-muted);max-width:680px;">App Storeの掲載情報ではアプリ内の対応言語は英語です。このページは日本語でアプリの情報を紹介しています。最新の仕様、価格、プライバシー情報はApp Storeをご確認ください。</p>
+        <div style="margin-top:24px;"><a href="https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499" class="btn btn--primary" target="_blank" rel="noopener">App StoreでNoise Vibe Spectrumを見る</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__links"><a href="../../../">ホーム</a><a href="../">アプリ紹介（英語）</a><a href="../privacy-policy.html">プライバシーポリシー（英語）</a><a href="../../../#contact">お問い合わせ</a></div>
+      <p>&copy; 2026 ShimSho. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

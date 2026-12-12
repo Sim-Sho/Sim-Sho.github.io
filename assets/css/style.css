@@ -422,6 +422,24 @@ a:hover {
   opacity: 0.4;
 }
 
+.language-switch {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 0 0;
+  font-size: 0.85rem;
+}
+
+.language-switch span {
+  color: var(--color-text-muted);
+}
+
+.language-switch a[aria-current="page"] {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
 /* =========================================
    Divider
    ========================================= */
