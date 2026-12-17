@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Noise Vibe Spectrum | Noise &amp; Vibration Analyzer</title>
-  <meta name="description" content="Measure noise in dB and analyze vibration on iPhone. Explore FFT and one-third-octave spectra, A/C weighting, and vibration evaluation with VC curves." />
+  <meta name="description" content="Measure noise in dB and analyze vibration on iPhone, iPad, and Mac. Explore FFT and one-third-octave spectra, A/C weighting, VC curves, and floor-vibration measurement considerations." />
   <meta name="google-site-verification" content="t3ZnGzvL0X9_WqXgMyGVdxlN3TEpaQOEZ_7VjFzFMsQ" />
   <link rel="canonical" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
   <link rel="alternate" hreflang="en" href="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ShimSho" />
   <meta property="og:title" content="Noise Vibe Spectrum | Noise &amp; Vibration Analyzer" />
-  <meta property="og:description" content="Measure noise in dB and analyze vibration on iPhone. Explore FFT and one-third-octave spectra, A/C weighting, and vibration evaluation with VC curves." />
+  <meta property="og:description" content="Measure noise in dB and analyze vibration on iPhone, iPad, and Mac. Explore FFT and one-third-octave spectra, A/C weighting, VC curves, and floor-vibration measurement considerations." />
   <meta property="og:url" content="https://sim-sho.github.io/apps/noise-vibe-spectrum/" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:card" content="summary" />
@@ -28,8 +28,8 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Noise Vibe Spectrum",
-    "description": "Measure ambient noise in dB with an iPhone or iPad, inspect vibration with the built-in accelerometer, and evaluate measurements using VC (Vibration Criteria) curves. View FFT and one-third-octave spectra, use A/C weighting, and optionally export CSV data with Premium.",
-    "operatingSystem": "iOS 13.0 or later",
+    "description": "Measure ambient noise in dB and inspect vibration on iPhone, iPad, and compatible Mac devices. View FFT and one-third-octave spectra, use A/C weighting, evaluate measurements using VC (Vibration Criteria) curves, and optionally export CSV data with Premium.",
+    "operatingSystem": "iOS 13.0 or later; macOS 11.0 or later with Apple M1 or later",
     "applicationCategory": "Business",
     "isAccessibleForFree": true,
     "offers": {
@@ -52,7 +52,7 @@
       "Evaluate vibration measurements using VC (Vibration Criteria) curves",
       "Optional CSV export and filters with the Premium upgrade"
     ],
-    "keywords": "noise meter, sound level meter, vibration measurement, vibration spectrum, VC curve, vibration criteria curve, FFT, one-third-octave bands, dB meter, iPhone, iPad",
+    "keywords": "noise meter, sound level meter, vibration measurement, vibration spectrum, VC curve, vibration criteria curve, floor vibration, floor vibration criteria, FFT, one-third-octave bands, dB meter, iPhone, iPad, Mac",
     "inLanguage": "en",
     "sameAs": "https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
   }
@@ -94,11 +94,11 @@
   <section class="hero">
     <div class="container">
       <div class="hero__icon">🔊</div>
-      <div class="hero__badge">iOS App</div>
+      <div class="hero__badge">iPhone, iPad &amp; Mac</div>
       <h1 class="hero__title">Noise Vibe <span class="highlight">Spectrum</span></h1>
       <p class="hero__subtitle">
-        Measure noise levels in dB with your iPhone's built-in microphone and inspect vibration with its accelerometer.
-        Explore FFT and one-third-octave spectra, use A/C weighting, and evaluate vibration measurements with VC curves.
+        Measure noise levels in dB and inspect vibration across iPhone, iPad, and compatible Mac devices.
+        Explore FFT and one-third-octave spectra, use A/C weighting, and review vibration measurements with VC curves.
       </p>
       <div class="btn-group">
         <a href="https://apps.apple.com/us/app/noise-vibe-spectrum/id6758724499"
@@ -118,8 +118,8 @@
     <div class="container">
       <h2 class="section__title">About the App</h2>
       <p style="color: var(--color-text-muted); font-size: 1rem; max-width: 680px;">
-        Noise Vibe Spectrum is a noise and vibration measurement app for iPhone and iPad.
-        Use the built-in microphone to monitor ambient sound in dB and the accelerometer to inspect vibration.
+        Noise Vibe Spectrum is a noise and vibration measurement app for iPhone, iPad, and Mac.
+        Use the built-in microphone to monitor ambient sound in dB and available motion sensors to inspect vibration.
         Review frequency data with FFT and one-third-octave views, use A/C weighting, and evaluate vibration measurements against VC (Vibration Criteria) curves. Readings depend on the device and measurement conditions and are not a substitute for calibrated professional equipment.
       </p>
     </div>
@@ -181,6 +181,13 @@
       <p style="color:var(--color-text-muted);max-width:680px;">
         VC (Vibration Criteria) curves show vibration reference levels by frequency. They are commonly used when evaluating vibration-sensitive environments, such as rooms for precision equipment or laboratories. Use VC curves as a reference when reviewing vibration measurements in Noise Vibe Spectrum. Curves are an evaluation aid, not a certification; use calibrated professional equipment when a formal measurement is required.
       </p>
+      <h3 style="margin-top:24px;">For floors and installed equipment</h3>
+      <p style="color:var(--color-text-muted);max-width:680px;">
+        A floor or machine platform should be evaluated in the place where it will actually be used. Installation method, support stiffness, nearby machinery, room layout, and the sensor's attachment position can materially change the reading. Keep the device firmly supported, avoid hand-held or temporary contact, and compare repeated measurements from the same location and orientation.
+      </p>
+      <p style="color:var(--color-text-muted);max-width:680px;margin-top:12px;">
+        VC curves are useful for equipment-sensitive areas, but they are not a universal pass/fail floor standard. For building floors or occupant comfort, use the project's specified acceptance criterion, and consult standards such as ISO 10137 or ISO 2631-2 where appropriate. A professional vibration engineer or calibrated instrument is required for compliance, commissioning, or safety-critical decisions.
+      </p>
       <h3 style="margin-top:24px;">Start a measurement</h3>
       <p style="color:var(--color-text-muted);max-width:680px;">
         The app interface is currently in English. Select the <strong>Vibration</strong> tab and tap <strong>Start</strong> to measure vibration, or choose <strong>Noise</strong> and tap <strong>Start</strong> to measure sound.
@@ -200,7 +207,7 @@
       </div>
       <div class="info-box">
         <div class="info-box__label">Platform</div>
-        <div class="info-box__value">iOS</div>
+        <div class="info-box__value">iOS 13.0+; macOS 11.0+ on Mac with Apple M1 or later</div>
       </div>
       <div class="info-box">
         <div class="info-box__label">Contact</div>
